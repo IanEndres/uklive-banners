@@ -1,0 +1,40 @@
+{
+  "banners": [
+    {
+      "site": "uk",
+      "slot": "main",
+      "path": "uk/main.jpg",
+      "sha256": "19190658ddba9330b2d29b1fb3a9052dbb8e2866c495d313979e77c877ba211b"
+    },
+    {
+      "site": "uk",
+      "slot": "Ad2",
+      "path": "uk/Ad2.jpg",
+      "sha256": "128111ae98429913d18c84c3381f28ac49fe7b2e0f02a399578dbab176f8dcad"
+    },
+    {
+      "site": "uk",
+      "slot": "Ad3",
+      "path": "uk/Ad3.jpg",
+      "sha256": "7a7ec7adab87fef53c1683079d642ba56c8ac764edb2471f68a89628ff6fa9e9"
+    },
+    {
+      "site": "euro",
+      "slot": "main",
+      "path": "euro/main.jpg",
+      "sha256": "19190658ddba9330b2d29b1fb3a9052dbb8e2866c495d313979e77c877ba211b"
+    },
+    {
+      "site": "euro",
+      "slot": "Ad2",
+      "path": "euro/Ad2.jpg",
+      "sha256": "128111ae98429913d18c84c3381f28ac49fe7b2e0f02a399578dbab176f8dcad"
+    },
+    {
+      "site": "euro",
+      "slot": "Ad3",
+      "path": "euro/Ad3.jpg",
+      "sha256": "7a7ec7adab87fef53c1683079d642ba56c8ac764edb2471f68a89628ff6fa9e9"
+    }
+  ]
+}
