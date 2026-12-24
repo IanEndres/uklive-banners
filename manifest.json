@@ -4,7 +4,7 @@
       "site": "uk",
       "slot": "main",
       "path": "uk/main.jpg",
-      "sha256": "f3aa943442ecd30b2d3be5d00c6c39b12f2e1ef25fa09695e79b5164a16d8fa2"
+      "sha256": "ef0a900351334924524213ae22935729d794dbe34beae27f0c9291e907574561"
     },
     {
       "site": "uk",
@@ -16,13 +16,13 @@
       "site": "uk",
       "slot": "Ad3",
       "path": "uk/Ad3.jpg",
-      "sha256": "0166c00ae09c75d8fc3c3a20a43855a8c58eb08df0e03aae048605594a93a756"
+      "sha256": "d584d1111ad724a70fe0a1be0c878d2312689c61ca93d7190af0d755817bca3b"
     },
     {
       "site": "euro",
       "slot": "main",
       "path": "euro/main.jpg",
-      "sha256": "f3aa943442ecd30b2d3be5d00c6c39b12f2e1ef25fa09695e79b5164a16d8fa2"
+      "sha256": "ef0a900351334924524213ae22935729d794dbe34beae27f0c9291e907574561"
     },
     {
       "site": "euro",
@@ -34,7 +34,7 @@
       "site": "euro",
       "slot": "Ad3",
       "path": "euro/Ad3.jpg",
-      "sha256": "0166c00ae09c75d8fc3c3a20a43855a8c58eb08df0e03aae048605594a93a756"
+      "sha256": "d584d1111ad724a70fe0a1be0c878d2312689c61ca93d7190af0d755817bca3b"
     }
   ]
 }
