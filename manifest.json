@@ -16,7 +16,7 @@
       "site": "uk",
       "slot": "Ad3",
       "path": "uk/Ad3.jpg",
-      "sha256": "d584d1111ad724a70fe0a1be0c878d2312689c61ca93d7190af0d755817bca3b"
+      "sha256": "08efc4682715d791d5a5d79e5d501a64da58899d8ca4d8f5da3f80bf7680fa61"
     },
     {
       "site": "euro",
@@ -34,7 +34,7 @@
       "site": "euro",
       "slot": "Ad3",
       "path": "euro/Ad3.jpg",
-      "sha256": "d584d1111ad724a70fe0a1be0c878d2312689c61ca93d7190af0d755817bca3b"
+      "sha256": "08efc4682715d791d5a5d79e5d501a64da58899d8ca4d8f5da3f80bf7680fa61"
     }
   ]
 }
