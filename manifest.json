@@ -4,7 +4,7 @@
       "site": "uk",
       "slot": "main",
       "path": "uk/main.jpg",
-      "sha256": "ef0a900351334924524213ae22935729d794dbe34beae27f0c9291e907574561"
+      "sha256": "9e00654020db89eb4a450df7fed9fffd3010869c0f620ad509c7fdf2af22172b"
     },
     {
       "site": "uk",
@@ -22,7 +22,7 @@
       "site": "euro",
       "slot": "main",
       "path": "euro/main.jpg",
-      "sha256": "ef0a900351334924524213ae22935729d794dbe34beae27f0c9291e907574561"
+      "sha256": "9e00654020db89eb4a450df7fed9fffd3010869c0f620ad509c7fdf2af22172b"
     },
     {
       "site": "euro",
